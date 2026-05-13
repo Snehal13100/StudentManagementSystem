@@ -1,0 +1,17 @@
+C:\Users\Snehal anmol tirpude\OneDrive\Desktop\StudentManagemnetSystem\StudentManagement.Repository\bin\Debug\net8.0\StudentManagement.Repository.deps.json
+C:\Users\Snehal anmol tirpude\OneDrive\Desktop\StudentManagemnetSystem\StudentManagement.Repository\bin\Debug\net8.0\StudentManagement.Repository.dll
+C:\Users\Snehal anmol tirpude\OneDrive\Desktop\StudentManagemnetSystem\StudentManagement.Repository\bin\Debug\net8.0\StudentManagement.Repository.pdb
+C:\Users\Snehal anmol tirpude\OneDrive\Desktop\StudentManagemnetSystem\StudentManagement.Repository\bin\Debug\net8.0\StudentManagement.Model.dll
+C:\Users\Snehal anmol tirpude\OneDrive\Desktop\StudentManagemnetSystem\StudentManagement.Repository\bin\Debug\net8.0\StudentManagement.Model.pdb
+C:\Users\Snehal anmol tirpude\OneDrive\Desktop\StudentManagemnetSystem\StudentManagement.Repository\obj\Debug\net8.0\StudentManagement.Repository.csproj.AssemblyReference.cache
+C:\Users\Snehal anmol tirpude\OneDrive\Desktop\StudentManagemnetSystem\StudentManagement.Repository\obj\Debug\net8.0\StudentManagement.Repository.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Snehal anmol tirpude\OneDrive\Desktop\StudentManagemnetSystem\StudentManagement.Repository\obj\Debug\net8.0\StudentManagement.Repository.AssemblyInfoInputs.cache
+C:\Users\Snehal anmol tirpude\OneDrive\Desktop\StudentManagemnetSystem\StudentManagement.Repository\obj\Debug\net8.0\StudentManagement.Repository.AssemblyInfo.cs
+C:\Users\Snehal anmol tirpude\OneDrive\Desktop\StudentManagemnetSystem\StudentManagement.Repository\obj\Debug\net8.0\StudentManagement.Repository.csproj.CoreCompileInputs.cache
+C:\Users\Snehal anmol tirpude\OneDrive\Desktop\StudentManagemnetSystem\StudentManagement.Repository\obj\Debug\net8.0\StudentM.A309F290.Up2Date
+C:\Users\Snehal anmol tirpude\OneDrive\Desktop\StudentManagemnetSystem\StudentManagement.Repository\obj\Debug\net8.0\StudentManagement.Repository.dll
+C:\Users\Snehal anmol tirpude\OneDrive\Desktop\StudentManagemnetSystem\StudentManagement.Repository\obj\Debug\net8.0\refint\StudentManagement.Repository.dll
+C:\Users\Snehal anmol tirpude\OneDrive\Desktop\StudentManagemnetSystem\StudentManagement.Repository\obj\Debug\net8.0\StudentManagement.Repository.pdb
+C:\Users\Snehal anmol tirpude\OneDrive\Desktop\StudentManagemnetSystem\StudentManagement.Repository\obj\Debug\net8.0\ref\StudentManagement.Repository.dll
+C:\Users\Snehal anmol tirpude\OneDrive\Desktop\StudentManagemnetSystem\StudentManagement.Repository\bin\Debug\net8.0\StudentManagement.Repository.runtimeconfig.json
+C:\Users\Snehal anmol tirpude\OneDrive\Desktop\StudentManagemnetSystem\StudentManagement.Repository\obj\Debug\net8.0\StudentManagement.Repository.genruntimeconfig.cache

@@ -1,0 +1,14 @@
+C:\Users\Snehal anmol tirpude\OneDrive\Desktop\StudentManagemnetSystem\StudentManagement.Model\bin\Debug\net8.0\StudentManagement.Model.deps.json
+C:\Users\Snehal anmol tirpude\OneDrive\Desktop\StudentManagemnetSystem\StudentManagement.Model\bin\Debug\net8.0\StudentManagement.Model.dll
+C:\Users\Snehal anmol tirpude\OneDrive\Desktop\StudentManagemnetSystem\StudentManagement.Model\bin\Debug\net8.0\StudentManagement.Model.pdb
+C:\Users\Snehal anmol tirpude\OneDrive\Desktop\StudentManagemnetSystem\StudentManagement.Model\obj\Debug\net8.0\StudentManagement.Model.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Snehal anmol tirpude\OneDrive\Desktop\StudentManagemnetSystem\StudentManagement.Model\obj\Debug\net8.0\StudentManagement.Model.AssemblyInfoInputs.cache
+C:\Users\Snehal anmol tirpude\OneDrive\Desktop\StudentManagemnetSystem\StudentManagement.Model\obj\Debug\net8.0\StudentManagement.Model.AssemblyInfo.cs
+C:\Users\Snehal anmol tirpude\OneDrive\Desktop\StudentManagemnetSystem\StudentManagement.Model\obj\Debug\net8.0\StudentManagement.Model.csproj.CoreCompileInputs.cache
+C:\Users\Snehal anmol tirpude\OneDrive\Desktop\StudentManagemnetSystem\StudentManagement.Model\obj\Debug\net8.0\StudentManagement.Model.dll
+C:\Users\Snehal anmol tirpude\OneDrive\Desktop\StudentManagemnetSystem\StudentManagement.Model\obj\Debug\net8.0\refint\StudentManagement.Model.dll
+C:\Users\Snehal anmol tirpude\OneDrive\Desktop\StudentManagemnetSystem\StudentManagement.Model\obj\Debug\net8.0\StudentManagement.Model.pdb
+C:\Users\Snehal anmol tirpude\OneDrive\Desktop\StudentManagemnetSystem\StudentManagement.Model\obj\Debug\net8.0\ref\StudentManagement.Model.dll
+C:\Users\Snehal anmol tirpude\OneDrive\Desktop\StudentManagemnetSystem\StudentManagement.Model\bin\Debug\net8.0\StudentManagement.Model.runtimeconfig.json
+C:\Users\Snehal anmol tirpude\OneDrive\Desktop\StudentManagemnetSystem\StudentManagement.Model\obj\Debug\net8.0\StudentManagement.Model.csproj.AssemblyReference.cache
+C:\Users\Snehal anmol tirpude\OneDrive\Desktop\StudentManagemnetSystem\StudentManagement.Model\obj\Debug\net8.0\StudentManagement.Model.genruntimeconfig.cache
